@@ -1,6 +1,9 @@
 import tkinter as tk
 import winsound
+<<<<<<< HEAD
 import csv
+=======
+>>>>>>> origin/main
 
 root = tk.Tk()
 root.title("LexiGrid")
@@ -8,6 +11,7 @@ root.geometry("800x600")
 root.configure(bg="#20231e")
 
 
+<<<<<<< HEAD
 questions = []
 
 f = open("data.csv", "r", newline="", encoding="utf-8")
@@ -19,6 +23,17 @@ for word in r:
 
 f.close()
 
+=======
+
+#replace questions with database
+questions = [
+    ("What is the capital of France?", "Paris"),
+    ("What is 2 + 2?", "4"),
+    ("What is the largest ocean on Earth?", "Pacific Ocean"),
+    ("Who wrote Romeo and Juliet?", "Shakespeare"),
+    ("What is the chemical symbol for water?", "H2O")
+]
+>>>>>>> origin/main
 
 current = 0
 score = 0
@@ -51,8 +66,12 @@ def submit():
         feedback.config(text=f"Final score: {score}")
         entry.config(state="disabled")
         button.config(state="disabled")
+<<<<<<< HEAD
 
         win_image = tk.PhotoImage(file="assets/lose.png")
+=======
+        win_image = tk.PhotoImage(file="assets/images (2).png")
+>>>>>>> origin/main
         image_label = tk.Label(root, image=win_image, bg="#20231e")
         image_label.image = win_image
         image_label.pack(pady=8)
@@ -62,8 +81,13 @@ def submit():
         feedback.config(text=f"Final score: {score}")
         entry.config(state="disabled")
         button.config(state="disabled")
+<<<<<<< HEAD
 
         win_image = tk.PhotoImage(file="assets/win.png")
+=======
+        win_image = tk.PhotoImage(file="assets/images.png")
+
+>>>>>>> origin/main
         image_label = tk.Label(root, image=win_image, bg="#20231e")
         image_label.image = win_image
         image_label.pack(pady=8)
@@ -103,7 +127,11 @@ button = tk.Button(
 )
 button.pack(pady=10)
 
+<<<<<<< HEAD
 entry.bind("<Return>", lambda event: submit())
+=======
+entry.bind("<Return>", submit)
+>>>>>>> origin/main
 
 feedback = tk.Label(
     root, text="Enter your answer",
